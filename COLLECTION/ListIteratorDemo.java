@@ -29,9 +29,11 @@ public class ListIteratorDemo {
         }
 
         System.out.println("Updated List: " + list);
-       System.out.println("Print elements in backward direction");
 
-        while (ltr.hasPrevious()) {
+       System.out.println("Print elements in backward direction..");
+
+        while (ltr.hasPrevious())
+         {
             System.out.println("\t===>" + ltr.previous());
         }
     }

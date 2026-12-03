@@ -11,6 +11,7 @@ public class MultiDimentionalArraylist {
    ArrayList<Integer> list3=new ArrayList<>();
 
    for(int i=1;i<5;i++){
+
     list1.add(i*1);
     list2.add(i*2);
     list3.add(i*3);
@@ -20,13 +21,18 @@ public class MultiDimentionalArraylist {
    mainList.add(list3);
    System.out.println(mainList);
 
-   System.out.println("   Printing from nested loop ------");
+   System.out.println(" ...  Printing from nested loop ------");
    for(int i=0;i<mainList.size();i++){
     ArrayList<Integer> currList=mainList.get(i);
-    for(int j=0;j<currList.size();j++){
+    for(int j=0;j<currList.size();j++)
+    {
+
          System.out.print(currList.get(j)+" ");
     }
+
     System.out.println();
    }
+
 }
+
 }
